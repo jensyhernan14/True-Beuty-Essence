@@ -1,0 +1,26 @@
+import React, { useState, useEffect } from 'react';
+import { ChevronDown, Instagram, MessageCircle } from 'lucide-react';
+
+export default function TrueBeautyEssence() {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 50);
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  const whatsappLink = "https://wa.me/5025976842?text=Hola,%20me%20interesa%20conocer%20sobre%20sus%20productos%20de%20skincare";
+  const instagramLink = "https://instagram.com/truebeautyessence.gt";
+
+  const products = [
+    {
+      id: 1,
+      name: "Round Lab 1025 Dokdo Toner",
+      desc: "Hidratación profunda con ingredientes marinos",
+      benefit: "Hidrata y refresca",
+      image: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600'%3E%3Crect fill='%23f5f5f5' width='400' height='600'/%3E%3Crect x='100' y='150' width='200' height='300' rx='20' fill='%23ffffff' stroke='%23e0e0e0' stroke-width='2'/%3E%3Ccircle cx='200' cy='180' r='40' fill='%23d4edda'/%3E%3Ctext x='200' y='520' font-size='16' font-weight='bold' text-anchor='middle' fill='%23333'>Toner Hidratante</text%3E%3C/svg%3E"
+    },
+    {
+      id: 2,
+      name: "Skin1004
